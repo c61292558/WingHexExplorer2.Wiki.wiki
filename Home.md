@@ -37,8 +37,8 @@
 ## 在羽云十六进制编辑器中编写并运行脚本
 
 点击上方的脚本工具栏-脚本编辑器
+![image](https://github.com/user-attachments/assets/0094ca12-74f0-4e15-8957-6d1f32af8f7b)
 
-![image-20241009160831085](markdown-pic/%E8%84%9A%E6%9C%AC%E5%BC%80%E5%8F%91%E6%95%99%E7%A8%8B/image-20241009160831085.png)
 
 点击脚本编辑器中的**新建**，并选择保存位置。
 
