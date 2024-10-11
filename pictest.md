@@ -2,4 +2,4 @@
 
 所以改为英文名称试试看
 
-![image-20241009173152029](markdown-pic/pictest/image-20241009173152029.png)
+![image-20241009173152029](https://raw.githubusercontent.com/c61292558/WingHexExplorer2.Wiki/refs/heads/master/markdown-pic/pictest/image-20241009173152029.png)
